@@ -1,0 +1,9 @@
+/build/
+/.gradle/
+/local.properties
+/signing/
+/releases/
+/diagnostic/build/
+.DS_Store
+*.apk
+*.idsig

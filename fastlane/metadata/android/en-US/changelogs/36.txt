@@ -1,0 +1,5 @@
+First public open-source release (1.0.0):
+• Full English and Chinese localization with in-app language switcher
+• Adaptive app icon and home screen branding
+• Lightweight Settings & About dialog with scan cache cleanup
+• Clear deletion confirmation dialog before invoking Android system delete

@@ -1,0 +1,10 @@
+KeepOne is a lightweight, 100% offline Android tool that helps you spot similar shots and keep only the best.
+
+Key features:
+• 100% Local & Private: Declares no internet permission. All photo analysis happens on your phone and feature hashes stay in a private local database.
+• Fast Smart Grouping: Supports Strict, Standard, and Loose similarity modes with local caching for near-instant re-scans.
+• Safe Two-Step Workflow: Swipe up in full-screen preview or select photos in the grid to stage them in a local Pending Delete queue first. Photos are only deleted after you review the queue and confirm Android's system delete prompt.
+• Motion Photo Friendly: Supports full-resolution zoomable preview and embedded motion-photo playback.
+• Minimal & Open Source: Pure native Java with zero third-party runtime libraries.
+
+Note: Deletion uses Android's system delete request. Whether deleted photos remain recoverable in your gallery's trash depends on your device manufacturer and OS version. Test with a disposable photo copy first if unsure.
