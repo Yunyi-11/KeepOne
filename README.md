@@ -50,6 +50,48 @@
 | :---: | :---: | :---: | :---: |
 | <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/1.png" width="190" /> | <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/2.png" width="190" /> | <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/3.png" width="190" /> | <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/4.png" width="190" /> |
 
+### Why KeepOne?
+
+| | KeepOne | Typical Photo Cleaners |
+| :--- | :---: | :---: |
+| **Internet permission** | None (100% offline) | Usually required |
+| **Ads & subscriptions** | None (free forever) | Frequent ads / paywalls |
+| **Third-party SDKs** | Zero | Analytics & ad SDKs |
+| **APK size** | ~105 KB | 20–100+ MB |
+| **Open source** | MIT License | Closed source |
+
+### Permissions & Privacy
+
+| Permission | Purpose |
+| :--- | :--- |
+| `READ_MEDIA_IMAGES` *(Android 13+)* | Read local photos to find similar shots |
+| `READ_MEDIA_VISUAL_USER_SELECTED` *(Android 14+)* | Support partial / selected photo access |
+| `READ_EXTERNAL_STORAGE` *(Android 11–12)* | Read local photos on older Android versions |
+
+**Explicitly NOT requested:** no `INTERNET`, no location, no background tracking, no telemetry, and no account login. All photo analysis runs locally on your device, and feature hashes are stored only inside the app's private database.
+
+### FAQ
+
+<details>
+<summary><b>Does KeepOne delete photos immediately when I select them?</b></summary>
+<p>No. Swiping up or checking photos only stages them in a local <b>Pending</b> queue. Nothing is touched until you open Pending, review your selection, and confirm Android's system delete prompt.</p>
+</details>
+
+<details>
+<summary><b>Why doesn't it scan cloud photos or videos?</b></summary>
+<p>KeepOne only scans local image files exposed by Android MediaStore. Cloud-only originals and videos are skipped to keep scanning fast and strictly offline.</p>
+</details>
+
+<details>
+<summary><b>Why is the APK only ~105 KB?</b></summary>
+<p>KeepOne is written in pure native Java using standard Android platform APIs—no heavy frameworks, no embedded web views, and zero third-party runtime libraries.</p>
+</details>
+
+<details>
+<summary><b>How do I get update notifications without internet permission?</b></summary>
+<p>You can click <b>Watch → Custom → Releases</b> at the top of this GitHub repository for email alerts, track releases with <a href="https://github.com/ImranR98/Obtainium">Obtainium</a>, or install via F-Droid once listed.</p>
+</details>
+
 ### Download
 
 - **GitHub Releases**: [Download the latest APK](https://github.com/Yunyi-11/KeepOne/releases/latest) (Android 11+)
@@ -112,6 +154,48 @@ done
 | 首页 | 相似照片 | 大图预览 | 待删除核对 |
 | :---: | :---: | :---: | :---: |
 | <img src="fastlane/metadata/android/zh-CN/images/phoneScreenshots/1.png" width="190" /> | <img src="fastlane/metadata/android/zh-CN/images/phoneScreenshots/2.png" width="190" /> | <img src="fastlane/metadata/android/zh-CN/images/phoneScreenshots/3.png" width="190" /> | <img src="fastlane/metadata/android/zh-CN/images/phoneScreenshots/4.png" width="190" /> |
+
+### 为什么选 KeepOne？
+
+| | 留一张（KeepOne） | 常见商业相册清理 App |
+| :--- | :---: | :---: |
+| **联网权限** | 无（100% 离线） | 通常需要联网 |
+| **广告与订阅** | 无（永久免费） | 常见开屏广告 / 付费订阅 |
+| **第三方 SDK** | 零 | 统计与广告 SDK |
+| **安装包体积** | 约 105 KB | 20–100+ MB |
+| **开源协议** | MIT 开源 | 闭源 |
+
+### 权限与隐私
+
+| 权限 | 用途 |
+| :--- | :--- |
+| `READ_MEDIA_IMAGES` *(Android 13+)* | 读取本地照片以识别相似图片 |
+| `READ_MEDIA_VISUAL_USER_SELECTED` *(Android 14+)* | 支持仅授权部分照片 |
+| `READ_EXTERNAL_STORAGE` *(Android 11–12)* | 在旧版 Android 上读取本地照片 |
+
+**明确不申请：** 无 `INTERNET` 联网权限、无定位权限、无后台追踪、无数据上报、无需登录账号。所有照片分析均在本机完成，特征数据仅保存在应用私有数据库中。
+
+### 常见问题（FAQ）
+
+<details>
+<summary><b>勾选照片后会立刻删除吗？</b></summary>
+<p>不会。在网格勾选或大图上滑只会把照片加入本地<b>「待删除」暂存清单</b>，随时可以保留或撤回。只有进入待删除清单并完成二次确认及系统授权后，才会执行删除。</p>
+</details>
+
+<details>
+<summary><b>为什么没有扫描云端原图和视频？</b></summary>
+<p>为了保持纯离线和快速扫描，留一张仅处理系统 MediaStore 提供的本地图片文件，不包含仅存在于云端的原件或视频。</p>
+</details>
+
+<details>
+<summary><b>为什么安装包只有约 105 KB？</b></summary>
+<p>应用采用纯原生 Java 与 Android 系统自带接口开发，没有引入任何庞大的框架、网页内核或第三方运行时依赖。</p>
+</details>
+
+<details>
+<summary><b>没有联网权限，后续怎么收到版本更新提醒？</b></summary>
+<p>可以在 GitHub 仓库右上角点击 <b>Watch → Custom → Releases</b> 订阅发版通知，或使用 <a href="https://github.com/ImranR98/Obtainium">Obtainium</a> 自动追踪更新，也欢迎等待 F-Droid 收录后自动更新。</p>
+</details>
 
 ### 使用步骤
 
