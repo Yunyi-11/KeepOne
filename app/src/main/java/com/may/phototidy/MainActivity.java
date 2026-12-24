@@ -1850,12 +1850,22 @@ public final class MainActivity extends Activity {
     List<Uri> selected = selection();
     if (selected.isEmpty()) return;
     if (reviewingQueue) {
+      android.content.SharedPreferences prefs = getSharedPreferences("keep_one_prefs", MODE_PRIVATE);
+      if (prefs.getBoolean("delete_warning_shown", false)) {
+        beginOperation(selected, false);
+        return;
+      }
+      int count = selected.size();
       new AlertDialog.Builder(this)
-          .setTitle(R.string.dialog_delete_title)
-          .setMessage(getString(R.string.dialog_delete_message, selected.size()))
+          .setTitle(getResources().getQuantityString(R.plurals.dialog_delete_title, count, count))
+          .setMessage(R.string.dialog_delete_message)
           .setNegativeButton(R.string.dialog_delete_cancel, null)
           .setPositiveButton(
-              R.string.dialog_delete_confirm, (d, w) -> beginOperation(selected, false))
+              R.string.dialog_delete_confirm,
+              (d, w) -> {
+                prefs.edit().putBoolean("delete_warning_shown", true).apply();
+                beginOperation(selected, false);
+              })
           .show();
     } else if (showingTrash) {
       beginOperation(selected, true);

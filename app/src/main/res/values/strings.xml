@@ -81,9 +81,13 @@
     <string name="action_withdraw_count">Keep %1$d</string>
     <string name="action_move_to_trash">Move to Trash</string>
     <string name="action_delete_count">Delete %1$d</string>
-    <string name="dialog_delete_title">Confirm Permanent Deletion</string>
-    <string name="dialog_delete_message">You are about to delete %1$d selected photo(s) using Android direct delete.\n\nDepending on your device and gallery app, deleted photos may not appear in Recently Deleted and may not be recoverable. Please confirm before continuing.</string>
-    <string name="dialog_delete_confirm">Continue to Delete</string>
+    <plurals name="dialog_delete_title">
+        <item quantity="one">Delete %1$d photo?</item>
+        <item quantity="other">Delete %1$d photos?</item>
+    </plurals>
+    <string name="dialog_delete_title">Delete %1$d photos?</string>
+    <string name="dialog_delete_message">Some devices skip Recently Deleted, so they may not be recoverable.</string>
+    <string name="dialog_delete_confirm">Delete</string>
     <string name="dialog_delete_cancel">Cancel</string>
     <string name="action_restore_count">Restore %1$d</string>
     <string name="action_move_to_queue_count">Add to Pending · %1$d</string>

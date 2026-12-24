@@ -81,9 +81,12 @@
     <string name="action_withdraw_count">撤回 %1$d 张</string>
     <string name="action_move_to_trash">移到回收站</string>
     <string name="action_delete_count">删除 %1$d 张</string>
-    <string name="dialog_delete_title">确认删除风险提示</string>
-    <string name="dialog_delete_message">即将通过系统直接删除已选的 %1$d 张照片。\n\n部分机型或系统相册不会将其放入“最近删除”，删除后可能无法恢复。请确认已核对照片后再继续。</string>
-    <string name="dialog_delete_confirm">已知晓风险，继续删除</string>
+    <plurals name="dialog_delete_title">
+        <item quantity="other">删除这 %1$d 张照片？</item>
+    </plurals>
+    <string name="dialog_delete_title">删除这 %1$d 张照片？</string>
+    <string name="dialog_delete_message">部分机型会跳过“最近删除”，删除后可能无法恢复。</string>
+    <string name="dialog_delete_confirm">删除</string>
     <string name="dialog_delete_cancel">取消</string>
     <string name="action_restore_count">恢复 %1$d 张</string>
     <string name="action_move_to_queue_count">移到待删除 · %1$d 张</string>
